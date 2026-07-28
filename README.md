@@ -182,7 +182,6 @@ The results were compared to determine the better-performing classifier for sent
 
 # Machine Learning & NLP Techniques Used
 
-- Natural Language Processing (NLP)
 - Supervised Machine Learning
 - Text Classification
 - TF-IDF Vectorization
